@@ -1,0 +1,21 @@
+name,seconds,uint8_note
+original_wavefront_S512,63.543,reference
+fused_wavefront_S512,22.514,2 of 262144 differ by 1
+cuda_graph_S512,3.595,same 2 pixels
+cuda_graph_S512_rerun,3.737,96 crop exact 0/9216
+cuda_graph_tile128,1.414,1 pixel vs fused tiles
+fused_tile128,6.636,
+cuda_graph_tile64,1.888,1 pixel vs fused tiles
+fused_tile64,3.125,
+cuda_graph_L7,3.551,random weights speed only
+cuda_graph_L5,2.580,random weights speed only
+cuda_graph_L3,2.397,random weights speed only
+cuda_graph_L1,2.431,random weights speed only
+cuda_graph_k3_L11,2.456,random weights speed only
+cuda_graph_row_L11,1.112,random weights speed only
+cuda_graph_row_L5,0.949,random weights speed only
+checker_L11_two_pass,0.2127,random weights speed only
+checker_L5_two_pass,0.1001,random weights speed only
+checker_L2_two_pass,0.0432,random weights speed only
+teacher_forcing,0.1469,not decoder-feasible
+fp16_fused,25.4057,15316 pixels differ

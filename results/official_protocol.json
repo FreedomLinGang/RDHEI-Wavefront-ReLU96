@@ -1,0 +1,24 @@
+{
+  "predictor": "ReLU-96, 11 masked residual blocks, 3.67M params",
+  "checkpoint": "ckpt/relu96_full_c128.pth",
+  "train": "COCO gray 25001 images, 128x128, SmoothL1+STE, epoch 195",
+  "inference": "streaming wavefront g=4r+c + layer cache, S=512 (deploy: S=128)",
+  "embed": {"d": 16, "T": 33, "codec": "NZ-MSB Huffman", "seed": 40},
+  "classic13": {
+    "tf_aae": 4.4361,
+    "tf_bpp": 3.5859,
+    "stream512_aae": 4.4362,
+    "stream512_bpp": 3.5856,
+    "stream512_time_s": 59.04
+  },
+  "tiles_stream_bpp": {"32": 3.5083, "64": 3.5509, "128": 3.5714, "256": 3.5807, "512": 3.5856},
+  "dt_best": {"d": 16, "T": 33, "bpp": 3.5859, "runner_up": "d=16 T=34 same 3.5859"},
+  "datasets": {"BOSSbase": 4.4963, "BOWS2": 4.4012, "UCID": 4.2274},
+  "rejected": [
+    "Gated-64 3.4554 bpp",
+    "ReLU-64 3.5271 bpp",
+    "dual_sl1 +0.0017 bpp",
+    "d=8 T=7 3.5783 bpp",
+    "radix-remainder R=8 +0.02 bpp (not adopted)"
+  ]
+}

@@ -1,0 +1,11 @@
+dataset_or_image,Yu2022,Zhang2024_asym,Yao2024,Yin2020,Ours_full128,note
+Airplane,3.9872,4.105,—,—,4.3465,Yu text; Zhang Asym table
+Baboon,1.4596,1.743,—,—,2.1659,Yu text; Zhang Asym table
+Jetplane,—,3.894,—,—,4.1804,Zhang Asym table
+Lena,—,3.451,—,—,3.9013,Zhang Asym table
+Man,—,3.158,—,—,3.5900,Zhang Asym table
+Tiffany,—,3.577,—,—,3.9971,Zhang Asym table
+BOSSbase,3.6823,4.156,3.793,3.361,4.4963,"Yin quoted by Yu; Zhang abstract 4.156 not 4.174"
+BOWS2,3.4568,4.063,3.705,3.246,4.4012,"Zhang abstract 4.063 not 4.080"
+UCID,—,3.450,—,—,4.2274,"Zhang abstract 3.450 not 3.466"
+# omitted unverified: Ankur dataset 4.0197/3.9343; Yuan 3.934/4.815 Airplane; MDGP 4.248/4.107/3.5345; 13-img MDGP avg 3.3218

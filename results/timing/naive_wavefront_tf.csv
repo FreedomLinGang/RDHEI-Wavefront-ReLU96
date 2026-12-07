@@ -1,0 +1,5 @@
+size,tf_s,naive_s,wavefront_s,naive_ms_per_px,wavefront_lines,naive_note,tiles_in_512,tf_512_tiled_s,naive_512_tiled_s,wf_512_tiled_s
+32,0.007,5.2822,2.7128,5.497,156,full ~953px timed,256,1.7927,1352.2395,694.4827
+64,0.0072,21.1438,9.6166,5.327,316,full ~3961px timed,64,0.4615,1353.2012,615.4609
+128,0.0194,84.7873,33.6483,5.257,636,full ~16121px timed,16,0.3099,1356.5976,538.3734
+256,0.0536,356.8325,123.2491,5.488,1276,partial 256px extrapolate,4,0.2143,1427.3302,492.9962
