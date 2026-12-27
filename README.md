@@ -65,4 +65,4 @@ Large-scale BOSSbase / BOWS2 / UCID rates were measured with teacher-forcing pre
 ## Notes
 
 - Datasets (`E:/lg/data/...` style paths in scripts) are **not** bundled; point local paths to your BOSSbase / BOWS2 / UCID / classic-image folders before running.
-- This repository contains **code + weights + result tables only** (no manuscript).
+- This repository contains **code + weights + result tables only**.
